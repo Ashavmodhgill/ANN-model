@@ -1,0 +1,1 @@
+-e "*.pt\n*.pth\n*.onnx\n*.h5\n*.pkl\n*.csv\n*.xlsx\n*.json\n.env\nconfig.py\n*.secrets\n.ipynb_checkpoints/\n__pycache__/\n*.py[cod]\nvenv/\nenv/\n.venv/" 
